@@ -42,26 +42,8 @@ The dataset contains automobile specifications and features such as:
 
 ### 5.1 Dataset Overview
 Displays the first five records, dataset dimensions, column names, data types, numerical columns, categorical columns, and feature availability.
-First Five Records:
-symboling	normalized-losses	make	fuel-type	aspiration	num-of-doors	body-style	drive-wheels	engine-location	wheel-base	...	bore	stroke	compression-ratio	horsepower	peak-rpm	city-mpg	highway-mpg	price	power_to_weight_ratio	combined_mpg
-0	3	NaN	alfa-romero	gas	std	two	convertible	rwd	front	88.6	...	3.47	2.68	9.0	111	5000.0	21	27	13495.0	43.563579	24.0
-1	3	NaN	alfa-romero	gas	std	two	convertible	rwd	front	88.6	...	3.47	2.68	9.0	111	5000.0	21	27	16500.0	43.563579	24.0
-2	1	NaN	alfa-romero	gas	std	two	hatchback	rwd	front	94.5	...	2.68	3.47	9.0	154	5000.0	19	26	16500.0	54.551895	22.5
-3	2	164.0	audi	gas	std	four	sedan	fwd	front	99.8	...	3.19	3.40	10.0	102	5500.0	24	30	13950.0	43.645700	27.0
-4	2	164.0	audi	gas	std	four	sedan	4wd	front	99.4	...	3.19	3.40	8.0	115	5500.0	18	22	17450.0	40.722380	20.0
-5 rows × 28 columns
 
 
-Dataset Dimensions:
-(205, 28)
-
-Column Names:
-['symboling', 'normalized-losses', 'make', 'fuel-type', 'aspiration', 'num-of-doors', 'body-style', 'drive-wheels', 'engine-location', 'wheel-base', 'length', 'width', 'height', 'curb-weight', 'engine-type', 'num-of-cylinders', 'engine-size', 'fuel-system', 'bore', 'stroke', 'compression-ratio', 'horsepower', 'peak-rpm', 'city-mpg', 'highway-mpg', 'price', 'power_to_weight_ratio', 'combined_mpg']
-
-Data Types:
-<class 'pandas.core.frame.DataFrame'>
-RangeIndex: 205 entries, 0 to 204
-Data columns (total 28 columns):
  #   Column                 Non-Null Count  Dtype  
 ---  ------                 --------------  -----  
  0   symboling              205 non-null    int64  
@@ -93,43 +75,7 @@ Data columns (total 28 columns):
  26  power_to_weight_ratio  205 non-null    float64
  27  combined_mpg           205 non-null    float64
 dtypes: float64(12), int64(6), object(10)
-memory usage: 45.0+ KB
 
-Numerical Columns:
-['symboling',
- 'normalized-losses',
- 'wheel-base',
- 'length',
- 'width',
- 'height',
- 'curb-weight',
- 'engine-size',
- 'bore',
- 'stroke',
- 'compression-ratio',
- 'horsepower',
- 'peak-rpm',
- 'city-mpg',
- 'highway-mpg',
- 'price',
- 'power_to_weight_ratio',
- 'combined_mpg']
-
-Categorical Columns:
-['make',
- 'fuel-type',
- 'aspiration',
- 'num-of-doors',
- 'body-style',
- 'drive-wheels',
- 'engine-location',
- 'engine-type',
- 'num-of-cylinders',
- 'fuel-system']
-
-Feature Availability:
-power_to_weight_ratio: True
-combined_mpg: True
 ### 5.2 Horsepower vs Price
 A scatter plot is used to analyze the relationship between automobile horsepower and price, with different fuel types represented using colors.
 <img width="602" height="455" alt="image" src="https://github.com/user-attachments/assets/4ccb416f-def2-43b0-b499-350a6460753d" />
