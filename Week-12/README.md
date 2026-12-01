@@ -43,39 +43,6 @@ The dataset contains automobile specifications and features such as:
 ### 5.1 Dataset Overview
 Displays the first five records, dataset dimensions, column names, data types, numerical columns, categorical columns, and feature availability.
 
-
- #   Column                 Non-Null Count  Dtype  
----  ------                 --------------  -----  
- 0   symboling              205 non-null    int64  
- 1   normalized-losses      164 non-null    float64
- 2   make                   205 non-null    object 
- 3   fuel-type              205 non-null    object 
- 4   aspiration             205 non-null    object 
- 5   num-of-doors           203 non-null    object 
- 6   body-style             205 non-null    object 
- 7   drive-wheels           205 non-null    object 
- 8   engine-location        205 non-null    object 
- 9   wheel-base             205 non-null    float64
- 10  length                 205 non-null    float64
- 11  width                  205 non-null    float64
- 12  height                 205 non-null    float64
- 13  curb-weight            205 non-null    int64  
- 14  engine-type            205 non-null    object 
- 15  num-of-cylinders       205 non-null    object 
- 16  engine-size            205 non-null    int64  
- 17  fuel-system            205 non-null    object 
- 18  bore                   205 non-null    float64
- 19  stroke                 205 non-null    float64
- 20  compression-ratio      205 non-null    float64
- 21  horsepower             205 non-null    int64  
- 22  peak-rpm               205 non-null    float64
- 23  city-mpg               205 non-null    int64  
- 24  highway-mpg            205 non-null    int64  
- 25  price                  205 non-null    float64
- 26  power_to_weight_ratio  205 non-null    float64
- 27  combined_mpg           205 non-null    float64
-dtypes: float64(12), int64(6), object(10)
-
 ### 5.2 Horsepower vs Price
 A scatter plot is used to analyze the relationship between automobile horsepower and price, with different fuel types represented using colors.
 <img width="602" height="455" alt="image" src="https://github.com/user-attachments/assets/4ccb416f-def2-43b0-b499-350a6460753d" />
