@@ -118,6 +118,7 @@ Grouped automobiles based on their body styles and calculated:
 - Average Curb Weight
 - Average Price
 - Average Combined MPG
+  <img width="889" height="490" alt="image" src="https://github.com/user-attachments/assets/594e828e-b8e6-4b89-80cd-539f3fa10911" />
 
 ### Task 9: Statistical Summary Across Engine Locations
 
@@ -127,6 +128,7 @@ Grouped automobiles based on engine locations and calculated:
 - Average Engine Size
 - Average Curb Weight
 - Average Price
+<img width="790" height="490" alt="image" src="https://github.com/user-attachments/assets/0f7a5ab1-fbc0-4de8-a15a-d505afef2b35" />
 
 Compared the characteristics of front-engine and rear-engine vehicles.
 
